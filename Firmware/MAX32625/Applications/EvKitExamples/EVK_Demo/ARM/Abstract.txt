@@ -1,0 +1,12 @@
+Evaluation Kit Demo
+
+Example functionality:
+Basic demo showing the functionality of the evaluation kit.
+
+ - Sends stdio to UART at 115200 baud.
+
+   - Connect CN1 on Eval Kit board to host computer USB port.
+
+ - Displays data on the LCD
+
+ - Blinks LEDs

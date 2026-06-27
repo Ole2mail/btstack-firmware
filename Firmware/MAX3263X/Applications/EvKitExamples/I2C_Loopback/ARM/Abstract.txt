@@ -1,0 +1,11 @@
+I2C Loopback Example
+
+This example uses the I2C Master to read/write to the I2C Slave. For this
+example you must connect P1.6 to P3.4 and P1.7 to P3.5. The Master will use
+P1.6 and P1.7. The slave will use P3.4 and P3.5. You must also connect the
+pull-up jumpers(JP23 and JP24) to the proper I/O voltage. Refer to JP27 to
+determine the I/O voltage. Other devices on the Evaluation Kit use the same
+I2C bus.
+
+This example cannot be combined with a PMIC or bluetooth example because the
+I2C slave uses GPIO pins for those devices.

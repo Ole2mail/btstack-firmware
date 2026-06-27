@@ -1,0 +1,25 @@
+var group__HPB__MTR =
+[
+    [ "MXC_F_HPB_MTR_RCSHI_POS", "group__HPB__MTR.html#gae4111a523297d696f42031c09f0a8ee3", null ],
+    [ "MXC_F_HPB_MTR_RCSHI", "group__HPB__MTR.html#gae66d1e7a976b5688521df72153082126", null ],
+    [ "MXC_F_HPB_MTR_WCSHI_POS", "group__HPB__MTR.html#ga15d6e8a62bd614cfc2a4fe26c31c9a8f", null ],
+    [ "MXC_F_HPB_MTR_WCSHI", "group__HPB__MTR.html#ga93ad658b61b0bfe9f9fddbcc0aa4797a", null ],
+    [ "MXC_F_HPB_MTR_RCSS_POS", "group__HPB__MTR.html#gad205006aca46ae3ed0afd14165752faf", null ],
+    [ "MXC_F_HPB_MTR_RCSS", "group__HPB__MTR.html#ga07e343135597716274881abbbf3162e5", null ],
+    [ "MXC_F_HPB_MTR_WCSS_POS", "group__HPB__MTR.html#ga82beb412780f42e17cffea9684698928", null ],
+    [ "MXC_F_HPB_MTR_WCSS", "group__HPB__MTR.html#gada141bbe9f32342fcfea19524b890bd4", null ],
+    [ "MXC_F_HPB_MTR_RCSH_POS", "group__HPB__MTR.html#ga66fb8d6558fd3bdda18d23da0450cbb2", null ],
+    [ "MXC_F_HPB_MTR_RCSH", "group__HPB__MTR.html#ga3b08cb3aca3cbef4818ca1e044767864", null ],
+    [ "MXC_F_HPB_MTR_WCSH_POS", "group__HPB__MTR.html#gab634d38cceb0c9a2d4d3b1d6bdf2cec6", null ],
+    [ "MXC_F_HPB_MTR_WCSH", "group__HPB__MTR.html#ga36b66ad8a3c85116fab4ef9f27826f68", null ],
+    [ "MXC_F_HPB_MTR_LTCY_POS", "group__HPB__MTR.html#ga0c188b2316fe392c26d4acdacc4aa088", null ],
+    [ "MXC_F_HPB_MTR_LTCY", "group__HPB__MTR.html#ga52bf13f240094a3a390376a89eb072cc", null ],
+    [ "MXC_V_HPB_MTR_LTCY_5CLOCK", "group__HPB__MTR.html#ga9606c412f26fb29214084a9f13d7eb2c", null ],
+    [ "MXC_S_HPB_MTR_LTCY_5CLOCK", "group__HPB__MTR.html#ga5707ecbdd6c8aa77936a24b4f9b8c0e5", null ],
+    [ "MXC_V_HPB_MTR_LTCY_6CLOCK", "group__HPB__MTR.html#ga3b5d4a28ed297b1cf64b8b019ba3e791", null ],
+    [ "MXC_S_HPB_MTR_LTCY_6CLOCK", "group__HPB__MTR.html#gac08afe1ca4c6a39c821ddea797ddd3b9", null ],
+    [ "MXC_V_HPB_MTR_LTCY_3CLOCK", "group__HPB__MTR.html#gace136d46be7cfdc23e9c75f354fdd1eb", null ],
+    [ "MXC_S_HPB_MTR_LTCY_3CLOCK", "group__HPB__MTR.html#ga196f89408a01521611ba3356190052d6", null ],
+    [ "MXC_V_HPB_MTR_LTCY_4CLOCK", "group__HPB__MTR.html#gac28e783765d87f59583c75feffd8ade8", null ],
+    [ "MXC_S_HPB_MTR_LTCY_4CLOCK", "group__HPB__MTR.html#ga5101ea7cad20cd36425c51c67b659fd0", null ]
+];

@@ -1,0 +1,27 @@
+var group__SPID__WAKEE =
+[
+    [ "MXC_F_SPID_WAKEE_TX_THRESH_POS", "group__SPID__WAKEE.html#ga147be8d92ddda62a7af569b79f7862e6", null ],
+    [ "MXC_F_SPID_WAKEE_TX_THRESH", "group__SPID__WAKEE.html#gadeb4b9e3bde09d403d59c4b182630296", null ],
+    [ "MXC_V_SPID_WAKEE_TX_THRESH_DIS", "group__SPID__WAKEE.html#gad0c6806156d7d0b3eee97a8a1b05a97c", null ],
+    [ "MXC_S_SPID_WAKEE_TX_THRESH_DIS", "group__SPID__WAKEE.html#gac11b5e97cc46b00c5a2aeacea747bad9", null ],
+    [ "MXC_V_SPID_WAKEE_TX_THRESH_EN", "group__SPID__WAKEE.html#gaede0e8fd2af49e2b150c3b27c462be4a", null ],
+    [ "MXC_S_SPID_WAKEE_TX_THRESH_EN", "group__SPID__WAKEE.html#ga3bd3a8eb75d15c90fc7e39343461e345", null ],
+    [ "MXC_F_SPID_WAKEE_TX_EMPTY_POS", "group__SPID__WAKEE.html#gae98a9b3e9e4cd67a3a3e44da638b1655", null ],
+    [ "MXC_F_SPID_WAKEE_TX_EMPTY", "group__SPID__WAKEE.html#gae37284563d98c5cdf68aa3a0a7677aee", null ],
+    [ "MXC_V_SPID_WAKEE_TX_EMPTY_DIS", "group__SPID__WAKEE.html#ga54d01ebc617b2f1f5a4342b43e3ebcbb", null ],
+    [ "MXC_S_SPID_WAKEE_TX_EMPTY_DIS", "group__SPID__WAKEE.html#ga4b9ea33b54799522e9d214c51cc2f6be", null ],
+    [ "MXC_V_SPID_WAKEE_TX_EMPTY_EN", "group__SPID__WAKEE.html#gab6c23d38ac3f67f1b97f7aaf0793c723", null ],
+    [ "MXC_S_SPID_WAKEE_TX_EMPTY_EN", "group__SPID__WAKEE.html#ga43cb8cad8f50ce6759b71efe3c4c5e72", null ],
+    [ "MXC_F_SPID_WAKEE_RX_THRESH_POS", "group__SPID__WAKEE.html#ga780019b65c590c5c89167180ca10e511", null ],
+    [ "MXC_F_SPID_WAKEE_RX_THRESH", "group__SPID__WAKEE.html#ga958f441cd34327731efcdf97882295b4", null ],
+    [ "MXC_V_SPID_WAKEE_RX_THRESH_DIS", "group__SPID__WAKEE.html#gac0516aca9e4f801cdbb1e56c4400eff3", null ],
+    [ "MXC_S_SPID_WAKEE_RX_THRESH_DIS", "group__SPID__WAKEE.html#gaeeb073534a6569209856c913945cc400", null ],
+    [ "MXC_V_SPID_WAKEE_RX_THRESH_EN", "group__SPID__WAKEE.html#gac12be4179407b9fd740a9772f908bcfa", null ],
+    [ "MXC_S_SPID_WAKEE_RX_THRESH_EN", "group__SPID__WAKEE.html#gad8f07ea6e50f7674969762c89c65a1a3", null ],
+    [ "MXC_F_SPID_WAKEE_RX_FULL_POS", "group__SPID__WAKEE.html#ga5a711e5063030e13f8d6b910aa73295f", null ],
+    [ "MXC_F_SPID_WAKEE_RX_FULL", "group__SPID__WAKEE.html#ga76e165c488ee4c58090288352471c2a0", null ],
+    [ "MXC_V_SPID_WAKEE_RX_FULL_DIS", "group__SPID__WAKEE.html#gaabdeef235c0530fba99fff4db5e5d17b", null ],
+    [ "MXC_S_SPID_WAKEE_RX_FULL_DIS", "group__SPID__WAKEE.html#gacba17f33561481710102c2a9bc74df85", null ],
+    [ "MXC_V_SPID_WAKEE_RX_FULL_EN", "group__SPID__WAKEE.html#gaf74aa42862804605881313751200e621", null ],
+    [ "MXC_S_SPID_WAKEE_RX_FULL_EN", "group__SPID__WAKEE.html#ga0855e2c1f9a51fdc9a971b770221c0e9", null ]
+];

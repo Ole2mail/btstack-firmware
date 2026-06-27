@@ -1,0 +1,11 @@
+The 'AES' project is a simple program for the MAX32630 and MAX32631
+microcontroller using the Maxim Integrated 'MAX32630/MAX32631 EV KIT' Evaluation
+Board, compliant to Cortex Microcontroller Software Interface Standard (CMSIS
+v2.0).
+
+Example functionality:
+ - Runs encryption and decryption on different bit size using NIST Monte-Carlo test vector.
+
+ - Display output on the LCD
+
+ - Output results via Serial

@@ -1,0 +1,24 @@
+This program shows LP0/LP1 wake-up times indicated by GPIO toggles. This
+example program does not use stdio or the LCD for status.
+
+Example functionality:
+    - LP0 and LP1 both wake up to LP3 (run mode).
+
+    1. LED3 blinks on program start.  - LP3
+    2. Press SW3 to begin. (LED3 on, other LEDs off) - LP3
+    3. Press SW2 to enter LP1. (LED1 on, other LEDs off) - LP1
+    4. Press SW2 to wake-up from LP1. (LED3 on, other LEDs off) - LP3
+    5. Press SW1 to enter LP0. (LED0 on, other LEDs off) - LP0
+    6. Press SW1 to wake-up from LP0 and restart program. (LED3 blinking) - LP3
+       - To measure wake-up times
+       - LP1 Wake-up - measure from falling edge of P4.3 to falling edge of P3.0
+       - LP0 Wake-up - measure from falling edge of P4.2 to falling edge of P3.0
+
+Debugging Note:
+    The JTAG debug interface is disabled in LP0 mode and will result
+    in the debugger losing connection to the MAX32625 when the part enters LP0.
+    It is recommended that debugging is done prior to entering LP0 and then
+    disconnecting the IDE from the debug session prior to entering LP0.
+
+Jumper Configuration:
+    No jumper configuration is required for the LP_WakeupTime Demo program.

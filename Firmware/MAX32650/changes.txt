@@ -1,0 +1,84 @@
+###### Changes in version 2.7.10-0 #############################################
+* Modified header files to explicitly include other header files they depend upon.
+* Resolved parameter name and type conflict in SYS_CLCD_Init function (mxc_sys.h).
+* Updated number of DMA channels to 16 (dma_regs.h).
+* Renamed 32KOUT field in RTC->oscctrl register to OUT32K (rtc_regs.h and rtc.c).
+* Changed I2C_MasterWrite routine to always wait for a stop condition before
+  returning, even in the case of an error condition (i2c.c).
+* Fixed a bug that left a system timer running after checking if a particular
+  clock was ready (mxc_sys.c).
+
+
+
+###### Changes in version 2.7.9-0 #############################################
+* Added support for MAX32651 devices.
+* Removed ADC_CTRL.chgpump_pwr field and moved ADC_CTRL.ref_sel in its place.
+  This matches the A2 revision of the silicon (adc_regs.h).
+* Fixed bug in DMA that was causing the source and destination widths to be set 
+  incorrectly (dma.c).
+* Added support for setting the I2C timeout (i2c.c).
+* Modified all SYS_* functions to return an error code (mxc_sys.c).
+* Added a function to check if the RTC is enabled (rtc.c).
+* Added functions to turn on/off the SDHC bus power (sdhc.c).
+* Improved handling of interrupt flags in the SDHC API (sdhc.c).
+* Added support for version 2 of the SDHC CSD structure (sdhc_lib.c).
+* Added return codes to the TMR_Init, TMR_Shutdown, and TMR_Config functions (tmr.c).
+* Added a UART_Disable function (uart.c).
+* Fixed a bug with the mxc_delay functions that prevented it from working with very
+  small delays (mxc_delay.c).
+* Fixed bug in SPI API that interfered with interrupts when the non-async functions were used (spi17y.c).
+* Fixed a critical section imbalance in the USB code (usb.c).
+* Added a function to the USB libraries to generate a standard USB test pattern (usb.c).
+* Added an example to show the use of DMA with SPI transactions.
+* Added an example to show using an SDHC card as a mass storage device.
+
+
+
+###### Changes in version 2.7.8-0 #############################################
+* Removed IAR and Keil project files from standard release package.  These 
+  files are now released directly through those IDES in a CMSIS pack file.
+* Modified USB CDC-ACM class to support the DTE signal (cdc_acm.c).
+* Added class chaining support to the USB CDC-ACM, HID keyboard, HID raw, and
+  mass storage classes to allow creation of composite devices.
+* Added lock/unlock information block functions (flc.c).
+* Improved the clock speed setting algorithm for high speed I2C (i2c.c).
+* Added support to properly align writes to the GCR_MEMCKCN register based on
+  chip revision (lp.c).
+* Fixed bug in SYS_Clock_Timout where the timeout value was not properly used 
+  (mxc_sys.c).
+* Added functions to retreive the USN (SYS_GetUSN) and the chip revision 
+  (SYS_GetRev) (mxc_sys.c).
+* Added support to properly read the RTC subsecond register based on chip 
+  revision (rtc.c).
+* Added an RTC_GetTime function to ensure an "atomic" read of the seconds and
+  subseconds registers together (rtc.c).
+* Fixed bug in SPI_Disable function to properly disable the SPI2 and SPI3
+  blocks (spi.c).
+* Minor SPI modifications and improvements (spi17y.c).
+* Switched to the softfp option for floating point instructions for better 
+  compatibility link-compatibility (gcc.mk).
+* Set LPCLK starting value based on chip revision (system_max32650.c).
+* Added necessary include paths to Eclipse projects to prevent false errors 
+  from appearing.
+
+
+
+###### Changes in version 2.7.7-0 #############################################
+* Added support for LPVDDPD regiser in PWRSEQ module.
+* Added SEMA_Init and SEMA_Shutdown functions to the semaphore API (sema.h).
+* Added WDT_Init function to watchdog API (wdt.h).
+* Added GPIO_Init function to the gpio API (gpio.h).
+* Added UART_Disable function to UART API (uart.h).
+* Fixed errors in EMCC_Disable, EMCC_Write_Alloc_Disable, 
+  EMCC_Critical_Word_First_Enable, and EMCC_Critical_Word_First_Disable 
+  functions (emcc.h)
+* Fixed error in ICC_Disable in the internal cache API (icc.h).
+* Fixed errors in SPI_Enable and SPI_Disable (spi17y.c).
+* Moved default implementation of SysTickHandler IRQ from startup_max32650.s 
+  into mxc_delay.h.
+* Added enum for SHA-256 in crypto_hasfunsel_t (crypto.h).
+* SYS_ClockEnable_X32K prototype changed. (mxc_sys.h).
+* RTC_ClearFlags (rtc.h) prototype changed to return an error if the flags
+  cannot be cleared.
+* SPI libraries modified to allow transactions with either the transmit or
+  receive buffers set to NULL.

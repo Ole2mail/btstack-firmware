@@ -1,0 +1,27 @@
+var group__EMCC__CACHE__CTRL =
+[
+    [ "MXC_F_EMCC_CACHE_CTRL_CACHE_EN_POS", "group__EMCC__CACHE__CTRL.html#ga5359fe8096369d58dfb6e032af68b011", null ],
+    [ "MXC_F_EMCC_CACHE_CTRL_CACHE_EN", "group__EMCC__CACHE__CTRL.html#ga4fa1edb98b321d5e25765b11de760f0a", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_CACHE_EN_DIS", "group__EMCC__CACHE__CTRL.html#ga9e680f5efa67a3abea94d487eb379302", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_CACHE_EN_DIS", "group__EMCC__CACHE__CTRL.html#ga4b65dd9f9a8fba3caf2d664888ac98b6", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_CACHE_EN_EN", "group__EMCC__CACHE__CTRL.html#gae2c9885c641efd15761d74fa82e1c957", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_CACHE_EN_EN", "group__EMCC__CACHE__CTRL.html#gadc19f5d924a857bf8629f2fd0b661c0c", null ],
+    [ "MXC_F_EMCC_CACHE_CTRL_WRITE_ALLOC_EN_POS", "group__EMCC__CACHE__CTRL.html#ga9ec21be4bcab3eb8ed2cae7f3a4330ee", null ],
+    [ "MXC_F_EMCC_CACHE_CTRL_WRITE_ALLOC_EN", "group__EMCC__CACHE__CTRL.html#ga2d5b2951d8a622ab012d9cc1892b8b9d", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_WRITE_ALLOC_EN_DIS", "group__EMCC__CACHE__CTRL.html#gacff61c0066bc09cae87dd137b2395b3e", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_WRITE_ALLOC_EN_DIS", "group__EMCC__CACHE__CTRL.html#ga2a74a9a2e905c8b088dcbf3ae042fbf9", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_WRITE_ALLOC_EN_EN", "group__EMCC__CACHE__CTRL.html#gaf2eca03d70fa953da301322381b0250a", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_WRITE_ALLOC_EN_EN", "group__EMCC__CACHE__CTRL.html#ga54157406ab38871340f2cebf37045124", null ],
+    [ "MXC_F_EMCC_CACHE_CTRL_CWFST_DIS_POS", "group__EMCC__CACHE__CTRL.html#ga581c4c5b5c12f203621d4e3772c7912b", null ],
+    [ "MXC_F_EMCC_CACHE_CTRL_CWFST_DIS", "group__EMCC__CACHE__CTRL.html#gacab697870f1159cb893262bd2a28745f", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_CWFST_DIS_DIS", "group__EMCC__CACHE__CTRL.html#ga16c138020596ff25d347a153ba9aec97", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_CWFST_DIS_DIS", "group__EMCC__CACHE__CTRL.html#ga7c101965d742feecbde380cb186f6371", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_CWFST_DIS_EN", "group__EMCC__CACHE__CTRL.html#ga7b416c3149397f08e64344e6e39cd584", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_CWFST_DIS_EN", "group__EMCC__CACHE__CTRL.html#ga42591e052aca43ec94bbd3bcab0d979a", null ],
+    [ "MXC_F_EMCC_CACHE_CTRL_CACHE_RDY_POS", "group__EMCC__CACHE__CTRL.html#gacc8b6912b246a26941f4edd8d6eb98d4", null ],
+    [ "MXC_F_EMCC_CACHE_CTRL_CACHE_RDY", "group__EMCC__CACHE__CTRL.html#gaf88f039651f3778ff21a97b79d8e23e5", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_CACHE_RDY_NOTREADY", "group__EMCC__CACHE__CTRL.html#ga5417625ed7a7090d1a00ffcbcf26f7ea", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_CACHE_RDY_NOTREADY", "group__EMCC__CACHE__CTRL.html#ga5f914c6c56ca081aeb00462199147743", null ],
+    [ "MXC_V_EMCC_CACHE_CTRL_CACHE_RDY_READY", "group__EMCC__CACHE__CTRL.html#ga7e25847f5e7dd458b54ae590816f48f4", null ],
+    [ "MXC_S_EMCC_CACHE_CTRL_CACHE_RDY_READY", "group__EMCC__CACHE__CTRL.html#gae9efdaa16dc4ed4bfc2b536a9b04ba3f", null ]
+];

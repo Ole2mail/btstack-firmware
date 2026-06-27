@@ -1,0 +1,23 @@
+SPI Slave Example
+SPIS example using the SPI Master Port 0 (SPIM0) and Slave Select 0 (SS0).
+
+
+Uses the on board master and slave on the Evaluation Kit to show the SPI Slave usage. The example sends
+data from the master to the slave. Then the slave inverts the data that it receives and sends
+it back to the master. This example is showing half duplex communications and demonstrates both master and slave in asynchronous mode
+
+  - When the SPI Master is in asynchronous mode, the SPI Slave is in synchronous mode.
+  - When the SPI Slave is in asynchronous mode, the SPI Master is in synchronous mode.
+
+Note:
+Asynchronous mode for both the Master and Slave is not supported.
+
+Note:
+Full duplex can be supported by sending both tx and rx at the same time. The example sets either tx or rx to NULL.
+
+Setup:
+Connect jumper wires as follows:
+   - P0.4 to P4.4
+   - P0.5 to P4.5
+   - P0.6 to P4.6
+   - P0.7 to P4.7

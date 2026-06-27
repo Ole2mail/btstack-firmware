@@ -1,0 +1,13 @@
+The 'Hello_World' project is a simple program for the MAX32625 and MAX32626
+microcontroller using the Maxim Integrated 'MAX32625/6 EV KIT' Evaluation
+Board, compliant to Cortex Microcontroller Software Interface Standard (CMSIS
+v2.0).
+
+Example functionality:
+
+ - Clock Settings:
+
+   - SYSCLK = 96.00 MHz
+
+ - The message "Hello World!" is displayed on the Evaluation Kit OLED and
+   transmitted via the UART on connector CN1 to a host terminal at 115,200 Baud, 8N1.

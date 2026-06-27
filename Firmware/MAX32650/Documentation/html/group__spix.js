@@ -1,0 +1,45 @@
+var group__spix =
+[
+    [ "SPIX_Registers", "group__spix__registers.html", "group__spix__registers" ],
+    [ "spix_req_t", "structspix__req__t.html", [
+      [ "mode", "structspix__req__t.html#ab1b313e38e4d9bb19ee2ed257591a55d", null ],
+      [ "sspol", "structspix__req__t.html#af693927733d74db37e981f0f9d964eb7", null ],
+      [ "baud", "structspix__req__t.html#af1b74170e17d38c89472d3b3ebe1af03", null ],
+      [ "ssact", "structspix__req__t.html#a9e55b3cd3b698af87e184de2f8a2c3e7", null ],
+      [ "ssiact", "structspix__req__t.html#a15a7afe798841183266b75f47a3941f6", null ],
+      [ "cmdval", "structspix__req__t.html#a6ebf076330595a0d815b87fcd8eafe5f", null ],
+      [ "cmdwth", "structspix__req__t.html#a9845a87b1171f473eedb9c8e9583d3b5", null ],
+      [ "adrwth", "structspix__req__t.html#a382d24ae94862ce876812cc5f33d482c", null ],
+      [ "datwth", "structspix__req__t.html#ac35b6f5b94598a262b60f6e9984ee033", null ],
+      [ "addr4", "structspix__req__t.html#a7ff30b5a785a9e1fb5f3981a7f98e590", null ],
+      [ "mdclk", "structspix__req__t.html#a1b96e89898ea0e731ddb0fef66e24c4f", null ],
+      [ "nocmd", "structspix__req__t.html#a223ce1d76fa509bfcc029bdaf9ec9793", null ],
+      [ "mddata", "structspix__req__t.html#a0d184fb28034fff35454d253b32471c1", null ],
+      [ "mdoe", "structspix__req__t.html#ace2a9d60d420acc420f272b05d1877a9", null ],
+      [ "fbmd", "structspix__req__t.html#a15e158692a4406839b69fd6695444579", null ],
+      [ "finv", "structspix__req__t.html#ae4114703983afe0275e4faad42f4a9aa", null ],
+      [ "busidle", "structspix__req__t.html#a4b9ecb6efb6aafc6a29fc1f7164c47a5", null ]
+    ] ],
+    [ "spix_cfg_mode_t", "group__spix.html#gac91f9fd8c0bc3a5d2039cabb846330d4", null ],
+    [ "spix_cfg_sspol_t", "group__spix.html#ga3747ba5977c480b7caee68622f4c1bde", null ],
+    [ "spix_cfg_ssact_t", "group__spix.html#ga3761125d47248e65723c8e2067b8d7ff", null ],
+    [ "spix_cfg_ssiact_t", "group__spix.html#ga69753fe3324c245abdc46cd215e8809d", [
+      [ "SYS_CLOCKS_1", "group__spix.html#gga69753fe3324c245abdc46cd215e8809da3e8206afe606d1beef96b1e3ab97e549", null ],
+      [ "SYS_CLOCKS_3", "group__spix.html#gga69753fe3324c245abdc46cd215e8809da7ca57cf66ffda91ebddc59bf0bd86a04", null ],
+      [ "SYS_CLOCKS_5", "group__spix.html#gga69753fe3324c245abdc46cd215e8809da2b21fe294fc1c70e148cc5fea76161ae", null ],
+      [ "SYS_CLOCKS_9", "group__spix.html#gga69753fe3324c245abdc46cd215e8809da5505b1a67fb53f471e9c559e3b552aac", null ]
+    ] ],
+    [ "spix_fctl_cmdwth_t", "group__spix.html#ga018d7402fcff90385c34f18964e553e3", null ],
+    [ "spix_fctl_adrwth_t", "group__spix.html#ga1df8fa7d935ce77f3cac800177584612", null ],
+    [ "spix_fctl_datwth_t", "group__spix.html#ga1000972a5a7b1c5c0aaa8cf0ed181b78", null ],
+    [ "spix_fctl_addr4_t", "group__spix.html#ga3d9be6207561478fb9d15879e9afed5b", null ],
+    [ "spix_mctl_nocmd_t", "group__spix.html#ga18e9b7ed4007dfc2248a7935ee9ec746", null ],
+    [ "spix_fctrl_fbmd_t", "group__spix.html#ga49a164082e854d5ae46f6703af2ed7cd", null ],
+    [ "spix_fctrl_finv_t", "group__spix.html#ga8b9304797218b1b413517ef8f673d1d6", null ],
+    [ "spix_ioctl_sclk_t", "group__spix.html#ga1305a523cbc6d8c15329d1b34cc0de23", null ],
+    [ "spix_ioctl_ss_t", "group__spix.html#ga33c1d741c894f9e6789a53674c7f6838", null ],
+    [ "spix_ioctl_sdio_t", "group__spix.html#gadba58f597059889ad5e9affeda396e3d", null ],
+    [ "spix_ioctl_pup_t", "group__spix.html#ga1df382fc07eb1b5e3f3339e3c1e736cf", null ],
+    [ "SPIX_setup", "group__spix.html#ga068a3e76b257d9aa09dd49e3ba3bc22a", null ],
+    [ "SPIX_ioctrl", "group__spix.html#ga04f06bc0c0ffafae5a47ff30a24e0cef", null ]
+];

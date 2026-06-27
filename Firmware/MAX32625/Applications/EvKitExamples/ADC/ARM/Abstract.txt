@@ -1,0 +1,11 @@
+The 'ADC' project is a simple program for the MAX32625 and MAX32626
+microcontroller using the Maxim Integrated 'MAX32625/6 EV KIT' Evaluation
+Board, compliant to Cortex Microcontroller Software Interface Standard (CMSIS
+v2.0).
+
+Example functionality:
+ - ADC Measurement
+
+ - Displays measurements on the LCD
+
+ - Measurement results transmitted via UART as 115,200bps serial

@@ -1,0 +1,90 @@
+###### Changes in version 2.7.8-0 #############################################
+* Added correct search paths to example Eclipse projects to eliminate errors
+  when searching for symbols.
+* Fixed bug in FreeRTOSDemo where RTC tick rate was calculated incorrectly.
+* Modified LP_EnterDeepSleepMode() and LP_EnterBackupMode() functions to not
+  automatically clear the wake status flags. This is now left to the caller.
+* Added routines in flc.c allowing access to the flash information block.
+* Added routines in i2c.c to control the I2C timeout.
+* Added routine to rtc.c to check if the RTC is already running.
+* Fixed bug in rtc.c that caused the RTC to report E_BUSY incorrectly.
+* Modified TMR_Init, TMR_Shutdown, and TMR_Config to return error code if the
+  function does not succeed.
+* Added routine to uart.c to allow disabling the UART.
+* Fixed bug in dma.c that caused the source and destinations widths to be set
+  incorrectly when configuring a DMA channel.
+* Modified I2C functions to abort on I2C bus error.
+* Fixed bug in mxc_delay.c routines that caused the routines to delay for
+  too long.
+* Fixed bug in SPI routines that was causing issues with interrupts when
+  synchronous transactions were used.
+
+###### Changes in version 2.7.5-0 #############################################
+* Added missing I2C1 peripheral to max32660.svd file.
+* I2C clock speed settings adjusted for better performance in high-speed mode.
+* I2C driver modified to better handle transactions using a repeated start.
+* I2C driver modified to return error when slave address is not acknowledged.
+* Improved API documentation.
+
+###### Changes in version 2.7.5-0 #############################################
+* Added SPI_Slave example
+* bbsir_regs.h updated to user proper offsets for the bb_sir2 and bb_sir3 
+  registers.
+* dma_regs.h updated to reflect the correct number of DMA channels supported.
+* Added a GPIO_Init function that must be called prior to using the functions 
+  of gpio.h/c  
+* I2C transactions modified to maintain the number of bytes actually 
+  transmitted.
+* Fixed bug in i2c.c where wrong register was written when attempting to flush
+  the TX and RX FIFOs.
+* Fixed bug in ICC_Disable function that was preventing cache from actually
+  being disabled.
+* Fixed bugs LP_DisableSRAMRetX, LP_DisableFastWk, LP_EnableBandGap, 
+  LP_EnableVCorePORSignal, LP_EnableLDO, LP_EnableVCoreSVM, and 
+  LP_EnableVCoreSVM that prevented the proper operation of these functions.
+* Remove the automatic clearing of wakeup flags prior to entering SLEEP, 
+  DEEPSLEEP, or BACKUP mode.  These flags should now be cleared using the 
+  LP_ClearWakeStatus function.
+* Move the SysTick handler function into mxc_delay.c.
+* Refactored the code of rtc.c to ensure proper reading and writing of the
+  hardware registers.
+* Added an RTC_GetTime function that performs an atomic read of the second and
+  subseconds together.
+* Added SPI_Enable, SPI_Disable, and SPI_Clear_fifo functions.
+* Added SPI code to disallow changing the character size in the middle of a
+  transaction.
+* Improved support for 3-wire and 4-wire SPI modes.
+* Modified SPI code to keep output line low when performing a transaction with
+  a transmit length of zero.
+* Modified SPI code to allow another transaction to be armed from within the
+  callback function of the current transaction.
+* Increased adjustment factor on UART baud1 register to +/- 3 allowing for more
+  margin of error.
+* Added UART_Disable function.
+
+###### Changes in version 2.7.4-1 #############################################
+* Added this changes.txt file
+* Fixed make files to properly make use of MXC_OPTIMIZE_CFLAGS
+* Changed make files to utilize HW floating point operations
+* Modified LP and RTC examples to use RTC API functions instead of directly 
+  using RT registers
+* Changed SPI example to use a faster SPI clock rate
+* Removed some "magic" values from the UART example
+* Minor formatting changes in various files
+* stdio __read function modified to exit when end of line character received
+* default implementation of stdio __backspace function provided
+* Corrected definition of SPI FIFO length
+* Fixed errors in FLC_Write128 function that caused only 32 bits to be written
+* Added I2C_AbortAsync function
+* Added support for driving digital clock source on 32KIN pin
+* Automatically enabling appropriate clock source when I2S peripheral is used
+* Added helper routines to rtc.c/h:  RTC_GetFlags, RTC_ClearFlags, 
+  RTC_GetSubSecond, and RTC_GetSecond
+* Improved SPI0 driver to allow reading characters without sending any.
+* Fixed issue with SPI0 peripheral where SS would be deasserted and reasserted
+  at the end of each transactions regardless of the state of the 'deass' field
+  of the request
+* Added workaround code for UART HW issue where setting the exact correct baud
+  rate causes framing error when receiving
+* Added WDT_Init function to maintain compatibility with other Maxim
+  microcontrollers.  It is not necessary to call this function for the MAX32660

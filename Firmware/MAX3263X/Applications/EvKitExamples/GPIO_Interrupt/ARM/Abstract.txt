@@ -1,0 +1,4 @@
+GPIO Callback Demo
+
+When GPIO Port 7 Pin 1 transitions from high to low, the LED transitions
+between Red and Green on the evaluation kit board.

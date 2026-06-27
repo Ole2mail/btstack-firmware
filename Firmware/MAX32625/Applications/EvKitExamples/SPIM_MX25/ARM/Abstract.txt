@@ -1,0 +1,15 @@
+The 'SPIM_MX25' project is a simple program for the MAX32625 and MAX32626
+microcontroller using the Maxim Integrated 'MAXX32625/6 EV KIT' Evaluation
+Board, compliant to Cortex Microcontroller Software Interface Standard (CMSIS
+v2.0).
+
+Example functionality:
+    Uses the MX25 SPI Flash Memory on the Evaluation Kit board to show
+    SPI Master functionality. Erases, writes, and then verifies the data.
+    BUFF_SIZE, MX25_BAUD, MX25_ADDR, and MX25_SPIM_WIDTH can be changed to
+    alter the communication between the devices. Refer to the schematic for the
+    pinout and ensure that there are no switches blocking the communication to
+    the MX25.
+
+Jumper Configuration:
+  No jumper configuration is required for the SPIM_MX25 program.

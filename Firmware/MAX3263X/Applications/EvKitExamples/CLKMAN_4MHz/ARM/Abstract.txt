@@ -1,0 +1,11 @@
+The 'CRC' project is a simple program for the MAX32630 and MAX32631
+microcontroller using the Maxim Integrated 'MAX32630/MAX32631 EV KIT' Evaluation
+Board, compliant to Cortex Microcontroller Software Interface Standard (CMSIS
+v2.0).
+
+Example functionality:
+ - Example showing how to use the CRC module.
+
+ - Sends results via serial to a host terminal.
+
+ - Connect USB cable from CN1 on Eval Kit board to USB on computer for terminal communicaitons at 115,200bps.

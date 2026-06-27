@@ -1,0 +1,7 @@
+var group__SPIXF__MEMSECCN =
+[
+    [ "MXC_F_SPIXF_MEMSECCN_DECEN_POS", "group__SPIXF__MEMSECCN.html#ga9e11706516d3d72a8ebe9878b9855de3", null ],
+    [ "MXC_F_SPIXF_MEMSECCN_DECEN", "group__SPIXF__MEMSECCN.html#ga76b351beb675241b60add0c8e284602a", null ],
+    [ "MXC_F_SPIXF_MEMSECCN_AUTH_DISABLE_POS", "group__SPIXF__MEMSECCN.html#ga7b0672e6dfd0ac3d6ac2eb7a3eb12ef9", null ],
+    [ "MXC_F_SPIXF_MEMSECCN_AUTH_DISABLE", "group__SPIXF__MEMSECCN.html#ga32b82a2d7de4a644b46febd47b647113", null ]
+];

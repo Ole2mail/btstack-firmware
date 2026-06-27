@@ -1,0 +1,13 @@
+The 'CLKMAN_4MHz' project is a simple program for the MAX32625 and MAX32626
+microcontroller using the Maxim Integrated 'MAX32625/6 EV KIT' Evaluation
+Board, compliant to Cortex Microcontroller Software Interface Standard (CMSIS
+v2.0).
+
+Example functionality:                                                   
+ - Switches the system clock from the 96MHz internal high speed oscillator to the 4MHz internal oscillator.
+
+ - Blinks LED0 and LED1, alternately on each clock change
+
+ - Clock speed shown on LCD
+ 
+ - Output results via Serial
